@@ -2,3 +2,10 @@
 My attempt to implementing sections as separate data structure instead of a type of item was a failure. The new data structure posed significant challenges for existing functionality, which either could not be implemented or was removed entirely. In hindsight, I've realized sections as a type of `Item` object provide much more flexibility in how users interact with their lists.
 
 The work leading up to this decision has been saved for posterity in the branch named [sectioned-lists](https://github.com/johneastman/todo/tree/sectioned-lists).
+
+# Standardizing the Export/Import Model
+I originally wanted to standardize how data was imported and exported to handle data model changes, but changes to the model:
+1. will not happen often
+2. could involve significant changes that would be difficult to automate (for example, a previously-failed effort adding `Section` objects between `List` and `Item` objects).
+
+Ultimately, whenever a change to the model happens, I'll need to manually handle that specific case for exporting and importing data.
