@@ -15,3 +15,6 @@ I originally wanted to standardize how data was imported and exported to handle 
 2. could involve significant changes that would be difficult to automate (for example, a previously-failed effort adding `Section` objects between `List` and `Item` objects).
 
 Ultimately, whenever a change to the model happens, I'll need to manually handle that specific case for exporting and importing data.
+
+# Collection View Header
+The header text should be defined in the props that use `CollectionViewHeader`. This is because the header text for items relies on the type of list to calculate the total number of items, and passing a list type to `CollectionViewHeader` wouldn't make sense for lists (since a list of `List`s doesn't have a list type).
