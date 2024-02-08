@@ -13,6 +13,12 @@ The work leading up to this decision has been saved for posterity in the branch 
 
 The second attempt involved adding an item type to `Item` objects. This worked better, but I ran into issues when trying to implement functionality for updating items within and adding items to sections. Challenges arose with trying to identify which section the user wanted to add items to and identifying where to add the new item based on the section's position and the user's desired new location (top of list, top of section, bottom of list, bottom of section).
 
+## Proposed New Implementation
+If I decide to implement sections in the future, I want to use an object-oriented approach:
+1. Create an interface `ItemCell` that has a cell type property (`Item` or `Section`).
+2. Create two objects, `Item` and `Section`, that inherit from that interface.
+3. Create two separate components for each item cell and display one or the other based on the cell type.
+
 # Standardizing the Export/Import Model
 I originally wanted to standardize how data was imported and exported to handle data model changes, but changes to the model:
 1. will not happen often
