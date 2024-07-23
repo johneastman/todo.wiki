@@ -4,3 +4,4 @@
     TypeError: Cannot set property setGestureState of [object Object] which has only a getter.
     ```
     Additional resource can be found [here](https://github.com/computerjazz/react-native-draggable-flatlist/blob/main/tests/index.test.js).
+* I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
