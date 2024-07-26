@@ -18,3 +18,22 @@ Allow the user to create projects with items associated with those projects. The
 
 #### Development Considerations
 * If two projects contain the same items, and both projects' items are added to the same list, the same items should be combined via adding both items' quantities. Items are considered the same if their names match.
+
+### Advanced List Filtering
+These are ideas for additional filter criteria for list actions. There is currently no need for these, but I want them documented in case that changes:
+* Filter on default position for new items: "top" or "bottom"
+* Is locked
+* Is unlocked
+* Items
+    * List contains no items
+    * List contains items
+    * All items in list are complete
+    * All items in list are incomplete
+    * All items are locked
+    * All items are unlocked
+    * Quantity is 0
+    * Quantity is greater than 0
+    * All items are complete
+    * All items are incomplete
+
+To complete this, I'd want to refactor the actions interface. If I used an interface, I could provide a text box for the user to input raw SQL/database queries.
