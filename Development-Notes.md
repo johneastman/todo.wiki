@@ -5,3 +5,16 @@
     ```
     Additional resource can be found [here](https://github.com/computerjazz/react-native-draggable-flatlist/blob/main/tests/index.test.js).
 * I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
+
+## Feature ideas
+
+### Projects
+Allow the user to create projects with items associated with those projects. The user will be able to add the items in a project to a list.
+
+#### Model
+* name: string
+* notes: string
+* items: Item[]
+
+#### Development Considerations
+* If two projects contain the same items, and both projects' items are added to the same list, the same items should be combined via adding both items' quantities. Items are considered the same if their names match.
