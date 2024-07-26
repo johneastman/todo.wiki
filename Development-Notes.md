@@ -37,3 +37,10 @@ These are ideas for additional filter criteria for list actions. There is curren
     * All items are incomplete
 
 To complete this, I'd want to refactor the actions interface. If I used an interface, I could provide a text box for the user to input raw SQL/database queries.
+
+### Left-Handed Mode
+Allow the user to choose left-hand or right-hand mode. This will change the location of UI elements. 
+
+I've considered implementing my own navigation functionality instead of using react-navigation, which might make this easier. One of the big problems is moving the back arrow to the other side of the screen (not sure if this is possible with `react-navigation`).
+
+This task would involve significant complexity.
