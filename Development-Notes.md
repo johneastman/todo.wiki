@@ -8,11 +8,9 @@
 * I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
 
 ## Testing
-The UI tests have become messy and confusing. I'm not convinced some of the tests are actually testing what should be being tested. I want to improve the quality of the UI tests to ensure they are robust.
+The UI tests have become messy and confusing. I'm not convinced some of the tests are actually testing what should be being tested. I want to improve the quality of the UI tests to ensure they are robust. However, there are limitations with the testing framework that prevent me from writing good tests.
 
 There are also a lot of tests missing that should be created.
-
-Implementations should be broken down into separate tests.
 
 ## Feature ideas
 
