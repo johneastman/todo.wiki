@@ -1,3 +1,4 @@
+## Previous Features
 * Import and Export pages functionality removed in [this commit](https://github.com/johneastman/todo/commit/edea7662fae08ff5196b44332016cce26789216f). Those features were removed after an API was created to store data in the cloud.
 * [This commit](https://github.com/johneastman/todo/commit/9a2057b1917fdb755e847a0035733668f589ff11#diff-160b2590964a24e07144d14fabcc65c2d080c70128eca667934f1061644b2690) removed the `react-native-reanimated` mock to resolve this error:
     ```
@@ -5,6 +6,13 @@
     ```
     Additional resource can be found [here](https://github.com/computerjazz/react-native-draggable-flatlist/blob/main/tests/index.test.js).
 * I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
+
+## Testing
+The UI tests have become messy and confusing. I'm not convinced some of the tests are actually testing what should be being tested. I want to improve the quality of the UI tests to ensure they are robust.
+
+There are also a lot of tests missing that should be created.
+
+Implementations should be broken down into separate tests.
 
 ## Feature ideas
 
