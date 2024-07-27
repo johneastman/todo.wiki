@@ -1,12 +1,13 @@
 ## Previous Features
-* Import and Export pages functionality removed in [this commit](https://github.com/johneastman/todo/commit/edea7662fae08ff5196b44332016cce26789216f). Those features were removed after an API was created to store data in the cloud.
+The following are features that were removed or not implemented but I may want to reference in the future.
+* [Import and Export Pages](https://github.com/johneastman/todo/commit/edea7662fae08ff5196b44332016cce26789216f): functionality removed after a backend API was created to store data in the cloud.
 * [This commit](https://github.com/johneastman/todo/commit/9a2057b1917fdb755e847a0035733668f589ff11#diff-160b2590964a24e07144d14fabcc65c2d080c70128eca667934f1061644b2690) removed the `react-native-reanimated` mock to resolve this error:
     ```
     TypeError: Cannot set property setGestureState of [object Object] which has only a getter.
     ```
     Additional resource can be found [here](https://github.com/computerjazz/react-native-draggable-flatlist/blob/main/tests/index.test.js).
-* I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
-* [Move items](https://github.com/johneastman/todo/commit/cca5b8ab5f74e945ca4f08f868b4be6fa6dde42c) functionality was reduced to only allow moving/copying items from the current list into other lists after checkboxes were removed from items.
+* [Left-hand mode](https://github.com/johneastman/todo/issues/7): I considered adding this functionality for accessibility, but I decided not to implemented it since I don't need it.
+* [Move items](https://github.com/johneastman/todo/commit/cca5b8ab5f74e945ca4f08f868b4be6fa6dde42c): this functionality was updated to only allow moving/copying items from the current list into other lists after checkboxes were removed from items.
 
 ## Testing
 The UI tests have become messy and confusing. I'm not convinced some of the tests are actually testing what should be being tested. I want to improve the quality of the UI tests to ensure they are robust. However, there are limitations with the testing framework that prevent me from writing good tests.
