@@ -6,6 +6,7 @@
     ```
     Additional resource can be found [here](https://github.com/computerjazz/react-native-draggable-flatlist/blob/main/tests/index.test.js).
 * I considered adding left-handed mode for accessibility, but I decided not to implemented it since I don't need it. However I'm keeping a reference to that task [here](https://github.com/johneastman/todo/issues/7) in case I decide to revive the effort.
+* [Move items](https://github.com/johneastman/todo/commit/cca5b8ab5f74e945ca4f08f868b4be6fa6dde42c) functionality was reduced to only allow moving/copying items from the current list into other lists after checkboxes were removed from items.
 
 ## Testing
 The UI tests have become messy and confusing. I'm not convinced some of the tests are actually testing what should be being tested. I want to improve the quality of the UI tests to ensure they are robust. However, there are limitations with the testing framework that prevent me from writing good tests.
